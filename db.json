@@ -1,0 +1,16 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "nama": "MUH. AHSAN ALMUBARAK",
+      "jurusan": "Informatika",
+      "email": "muhaksatulmubarak@gmail.com"
+    },
+    {
+      "id": 2,
+      "nama": "MUH. AHSAN ALMUBARAK",
+      "jurusan": "Informatika",
+      "email": "muhaksatulmubarak@gmail.com"
+    }
+  ]
+}
